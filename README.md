@@ -42,8 +42,9 @@ https://raw.githubusercontent.com/mozhi66/dsh-plugin-categories/main/index.json
 
 之后在「发现」里搜索 `分类`、`categories` 或 `@mozhi66` 即可找到本插件并一键安装。
 本仓库根目录的 `index.json` 是 DSH 插件市场索引（format 1，由 `@deepseek-ai/dsh-plugin-market-index` 校验）；
-**发新版本时必须同步更新它**：`version`（精确 SemVer）、`publishTimestamp`（Unix 秒）、
-`source.commit`（40 位完整小写 SHA，`git rev-parse HEAD`），否则市场仍会列出并安装旧版本。
+**发新版本时必须同步更新它**：`version`（精确 SemVer）、`publishTimestamp`（Unix 秒）和 `source`。
+当前 `source.type` 为 `npm`，发布 npm 新版本后更新 `version` / `publishTimestamp` 即可；
+如果改用 git 源，还需更新 `source.commit`（40 位完整小写 SHA，`git rev-parse HEAD`），否则市场仍会列出并安装旧版本。
 
 **方式三：直接按 GitHub 地址安装（无需克隆）**：DSH 设置 → 插件 → **添加插件**，在输入框粘贴仓库地址：
 

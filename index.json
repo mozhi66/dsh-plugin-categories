@@ -11,7 +11,10 @@
   "metadata": {
     "categories": {
       "management": {
-        "title": { "en": "Management", "zh-cn": "管理" }
+        "title": {
+          "en": "Management",
+          "zh-cn": "管理"
+        }
       }
     },
     "labels": {},
@@ -25,25 +28,32 @@
         "zh-cn": "插件分类"
       },
       "description": {
-        "en": "Plugin Categories for DSH: categorize installed plugins (skins, MCP, tools, ...) and batch-enable or disable whole categories, with automatic skin detection.",
-        "zh-cn": "DSH 插件分类管理：把已安装插件按分类整理（皮肤、MCP、工具……），支持分类批量启停、拖拽排序和皮肤自动识别。"
+        "en": "Categorize the plugins installed in a DSH profile into groups (skins, MCP, tools, ...), with per-category batch enable/disable, drag reordering, and automatic skin detection.",
+        "zh-cn": "把当前 profile 已安装的插件按分类整理（皮肤、MCP、工具……），支持分类批量启停、拖拽排序与皮肤自动识别。"
       },
       "author": "mozhi66",
       "homepage": "https://github.com/mozhi66/dsh-plugin-categories#readme",
-      "repository": { "url": "https://github.com/mozhi66/dsh-plugin-categories" },
+      "repository": {
+        "url": "https://github.com/mozhi66/dsh-plugin-categories"
+      },
       "metadata": {
         "category": "management",
-        "keywords": ["plugin", "categories", "organize", "skins", "mcp", "分类"],
+        "keywords": [
+          "plugin",
+          "categories",
+          "organize",
+          "skins",
+          "mcp",
+          "分类"
+        ],
         "labels": []
       },
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1798644127,
+          "publishTimestamp": 1798646359,
           "source": {
-            "type": "git",
-            "url": "https://github.com/mozhi66/dsh-plugin-categories",
-            "commit": "136dbe3ef0b96ed6071e9d8cee8e025f03f80530"
+            "type": "npm"
           }
         }
       ]
