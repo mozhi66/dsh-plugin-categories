@@ -21,7 +21,7 @@ window.__ModuleLoader__.load({
   // script registered. A shorter id reads as "not registered", retries the
   // one-resource URL, and the second execution throws duplicate-registration
   // — which is exactly how this crashed web boot before the id was fixed.
-  id: '@dsh-external/dsh-plugin-categories',
+  id: '@mozhi66/dsh-plugin-categories',
   factory: require => {
     const module = { exports: {} }
     const exports = module.exports

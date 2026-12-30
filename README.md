@@ -18,18 +18,34 @@ DeepSeek Harness（DSH）的**分类管理插件的插件**：把当前 profile 
 
 ## 安装
 
-**通过插件市场搜索安装**：DSH → 插件 → **发现** → **添加索引源**，粘贴：
+**方式一：在插件市场搜索安装（推荐）**
+
+在 DSH 的插件市场（dshmarket：**设置 → Plugin Market**）搜索「插件分类」「categories」或「mozhi66」，找到 **mozhi66/dsh-plugin-categories** 后点击安装即可。本插件已收录进 awesome-dsh-plugin 精选目录：
+
+```
+https://awesome-dsh-plugin.com/zh/p/mozhi66/dsh-plugin-categories
+```
+
+插件包名是 `@mozhi66/dsh-plugin-categories`，已发布到 npm；也可以直接用命令行安装（npm 发布 24 小时内需写明确版本号）：
+
+```sh
+dsh plugin add @mozhi66/dsh-plugin-categories@0.1.0
+```
+
+**方式二：在官方「发现」页添加索引源**
+
+先在 **插件 → 实验性插件** 中开启「自定义插件索引」，然后到 **插件 → 发现 → 添加索引源**，粘贴：
 
 ```
 https://raw.githubusercontent.com/mozhi66/dsh-plugin-categories/main/index.json
 ```
 
-之后在「发现」里搜索 `分类`、`categories` 或 `@dsh-external` 即可找到本插件并一键安装。
+之后在「发现」里搜索 `分类`、`categories` 或 `@mozhi66` 即可找到本插件并一键安装。
 本仓库根目录的 `index.json` 是 DSH 插件市场索引（format 1，由 `@deepseek-ai/dsh-plugin-market-index` 校验）；
 **发新版本时必须同步更新它**：`version`（精确 SemVer）、`publishTimestamp`（Unix 秒）、
 `source.commit`（40 位完整小写 SHA，`git rev-parse HEAD`），否则市场仍会列出并安装旧版本。
 
-**直装（推荐，无需克隆）**：DSH 设置 → 插件 → **添加插件**，在输入框粘贴仓库地址：
+**方式三：直接按 GitHub 地址安装（无需克隆）**：DSH 设置 → 插件 → **添加插件**，在输入框粘贴仓库地址：
 
 ```
 https://github.com/mozhi66/dsh-plugin-categories
@@ -123,7 +139,7 @@ npx @deepseek-ai/dsh web --patch <插件所在目录>\cordis.patch.yml
 ```yaml
 - insert:
     - id: plugin-categories
-      name: '@dsh-external/dsh-plugin-categories'
+      name: '@mozhi66/dsh-plugin-categories'
       config:
         categories:
           - id: mcp

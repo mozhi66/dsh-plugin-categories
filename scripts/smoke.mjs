@@ -78,16 +78,16 @@ if (JSON.parse(readFileSync(join(dataDir, 'assignments.json'), 'utf8')).assignme
 // 7. Data-dir probing: a bundle's own package root (ships cordis.patch.yml,
 //    declares dsh.bundle) must not match; a manifest with dsh.profile does.
 const tree = mkdtempSync(join(tmpdir(), 'curator-probe-'))
-const bundleRoot = join(tree, 'node_modules', '@dsh-external', 'dsh-plugin-categories')
+const bundleRoot = join(tree, 'node_modules', '@mozhi66', 'dsh-plugin-categories')
 mkdirSync(bundleRoot, { recursive: true })
-writeFileSync(join(bundleRoot, 'package.json'), JSON.stringify({ name: '@dsh-external/dsh-plugin-categories', dsh: { bundle: {} } }))
+writeFileSync(join(bundleRoot, 'package.json'), JSON.stringify({ name: '@mozhi66/dsh-plugin-categories', dsh: { bundle: {} } }))
 writeFileSync(join(bundleRoot, 'cordis.patch.yml'), '- insert: []\n')
 const bundleProbe = resolveDataDirSync({}, pathToFileURL(join(bundleRoot, 'lib', 'index.js')).href)
 if (bundleProbe.startsWith(bundleRoot)) throw new Error(`bundle root must not match: ${bundleProbe}`)
 const profileDir = join(tree, 'profiles', 'web')
 mkdirSync(profileDir, { recursive: true })
 writeFileSync(join(profileDir, 'package.json'), JSON.stringify({ dsh: { profile: { bundles: [] } } }))
-const probed = resolveDataDirSync({}, pathToFileURL(join(profileDir, 'node_modules', '@dsh-external', 'dsh-plugin-categories', 'lib', 'index.js')).href)
+const probed = resolveDataDirSync({}, pathToFileURL(join(profileDir, 'node_modules', '@mozhi66', 'dsh-plugin-categories', 'lib', 'index.js')).href)
 if (!probed.endsWith('.plugin-categories') || !probed.startsWith(profileDir)) throw new Error(`profile probe failed: ${probed}`)
 // 7b. A profile that only holds cordis.patch.yml (no dsh.profile key yet) still matches.
 const patchOnly = join(tree, 'profiles', 'fresh')
